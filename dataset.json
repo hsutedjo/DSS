@@ -1,0 +1,202 @@
+[
+  {
+    "instruction": "Which investment gives the highest return?",
+    "output": "Stocks give the highest return at around 10% annually, compared to gold at 6% and bonds at 5%."
+  },
+  {
+    "instruction": "Which asset has the best return?",
+    "output": "Stocks provide the best return at around 10%, while gold gives 6% and bonds give 5% annually."
+  },
+  {
+    "instruction": "What investment yields the highest profit?",
+    "output": "Stocks yield the highest profit at about 10% annually, compared to gold at 6% and bonds at 5%."
+  },
+  {
+    "instruction": "Compare returns of stocks, gold, and bonds.",
+    "output": "Stocks return about 10% annually, gold returns 6%, and bonds return 5%."
+  },
+  {
+    "instruction": "Explain the return difference between stocks, gold, and bonds.",
+    "output": "Stocks provide around 10% return, gold about 6%, and bonds around 5% annually."
+  },
+  {
+    "instruction": "How do stocks, gold, and bonds compare in returns?",
+    "output": "Stocks have the highest return at 10%, followed by gold at 6% and bonds at 5%."
+  },
+  {
+    "instruction": "Which investment is safest?",
+    "output": "Bonds are the safest investment with stable returns around 5%, compared to gold at 6% and stocks at 10%."
+  },
+  {
+    "instruction": "What is the safest asset to invest in?",
+    "output": "Bonds are considered the safest, offering stable returns of about 5% annually."
+  },
+  {
+    "instruction": "Which investment has the lowest risk?",
+    "output": "Bonds have the lowest risk, with consistent returns of around 5% annually."
+  },
+  {
+    "instruction": "Which investment is best for long-term growth?",
+    "output": "Stocks are best for long-term growth, offering returns of about 10% annually."
+  },
+  {
+    "instruction": "What is the best asset for long-term investment?",
+    "output": "Stocks are ideal for long-term investment, with expected returns around 10% annually."
+  },
+  {
+    "instruction": "Which asset grows the fastest over time?",
+    "output": "Stocks grow the fastest over time, providing around 10% annual returns."
+  },
+  {
+    "instruction": "What is the average return of stocks?",
+    "output": "Stocks have an average return of about 10% annually."
+  },
+  {
+    "instruction": "How much return do stocks usually provide?",
+    "output": "Stocks usually provide around 10% return per year."
+  },
+  {
+    "instruction": "What is the expected return from stocks?",
+    "output": "The expected return from stocks is about 10% annually."
+  },
+  {
+    "instruction": "What is the return of gold investment?",
+    "output": "Gold provides returns of around 6% annually."
+  },
+  {
+    "instruction": "How much does gold typically return?",
+    "output": "Gold typically returns about 6% per year."
+  },
+  {
+    "instruction": "What is the average gold return?",
+    "output": "The average return of gold is around 6% annually."
+  },
+  {
+    "instruction": "What is the return of bonds?",
+    "output": "Bonds provide returns of around 5% annually."
+  },
+  {
+    "instruction": "How much return do bonds give?",
+    "output": "Bonds typically give around 5% return per year."
+  },
+  {
+    "instruction": "What is the average bond return?",
+    "output": "The average return for bonds is about 5% annually."
+  },
+  {
+    "instruction": "Why do stocks have higher returns?",
+    "output": "Stocks have higher returns around 10% because companies grow over time, unlike gold at 6% and bonds at 5%."
+  },
+  {
+    "instruction": "Why do stocks outperform bonds?",
+    "output": "Stocks outperform bonds because they generate around 10% returns, while bonds provide only 5%."
+  },
+  {
+    "instruction": "Why are stocks more profitable than gold?",
+    "output": "Stocks are more profitable with returns around 10%, compared to gold at 6% annually."
+  },
+  {
+    "instruction": "Why are bonds considered stable?",
+    "output": "Bonds are stable because they provide consistent returns of around 5% annually."
+  },
+  {
+    "instruction": "Why do investors choose bonds?",
+    "output": "Investors choose bonds for stability and steady returns of about 5% annually."
+  },
+  {
+    "instruction": "Why are bonds low risk?",
+    "output": "Bonds are low risk because they provide predictable returns of around 5%."
+  },
+  {
+    "instruction": "Why is gold used as a safe asset?",
+    "output": "Gold is used as a safe asset because it maintains stable returns around 6% annually."
+  },
+  {
+    "instruction": "Why do people invest in gold?",
+    "output": "People invest in gold for stability, with returns around 6% annually."
+  },
+  {
+    "instruction": "Why is gold better than bonds sometimes?",
+    "output": "Gold can be better than bonds because it offers slightly higher returns of around 6% compared to 5%."
+  },
+  {
+    "instruction": "Which investment is best for beginners?",
+    "output": "Bonds are best for beginners due to their stable 5% returns and lower risk."
+  },
+  {
+    "instruction": "What investment should beginners choose?",
+    "output": "Beginners should choose bonds because they provide stable returns of around 5%."
+  },
+  {
+    "instruction": "Which asset is suitable for low-risk investors?",
+    "output": "Bonds are suitable for low-risk investors, offering returns of around 5% annually."
+  },
+  {
+    "instruction": "Which asset is suitable for high-risk investors?",
+    "output": "Stocks are suitable for high-risk investors, offering returns of about 10% annually."
+  },
+  {
+    "instruction": "What investment is best for aggressive investors?",
+    "output": "Aggressive investors prefer stocks because they offer higher returns around 10%."
+  },
+  {
+    "instruction": "Which asset gives higher return with higher risk?",
+    "output": "Stocks give higher returns of around 10% but come with higher risk."
+  },
+  {
+    "instruction": "What is the return of a balanced portfolio?",
+    "output": "A balanced portfolio typically gives around 7% return annually by combining stocks, gold, and bonds."
+  },
+  {
+    "instruction": "How much return does a diversified portfolio give?",
+    "output": "A diversified portfolio gives around 7% annually by mixing stocks, gold, and bonds."
+  },
+  {
+    "instruction": "What is the expected return from diversification?",
+    "output": "Diversification results in moderate returns of around 7% annually."
+  },
+  {
+    "instruction": "How do investors reduce risk?",
+    "output": "Investors reduce risk by diversification, aiming for stable returns around 7% annually."
+  },
+  {
+    "instruction": "What is the benefit of diversification?",
+    "output": "Diversification balances risk and return, usually resulting in around 7% annual returns."
+  },
+  {
+    "instruction": "Which investment gives passive income?",
+    "output": "Bonds provide passive income with stable returns of around 5% annually."
+  },
+  {
+    "instruction": "What asset is good for steady income?",
+    "output": "Bonds are good for steady income, offering around 5% annually."
+  },
+  {
+    "instruction": "Which investment gives consistent returns?",
+    "output": "Bonds give consistent returns of about 5% annually."
+  },
+  {
+    "instruction": "Which investment protects against inflation?",
+    "output": "Gold protects against inflation and provides around 6% annual returns."
+  },
+  {
+    "instruction": "What asset is good during inflation?",
+    "output": "Gold is good during inflation, offering stable returns of around 6%."
+  },
+  {
+    "instruction": "How does gold perform in inflation?",
+    "output": "Gold performs well in inflation, with returns around 6% annually."
+  },
+  {
+    "instruction": "Which investment is predictable?",
+    "output": "Bonds are the most predictable, offering stable returns of around 5% annually."
+  },
+  {
+    "instruction": "Which asset has stable returns?",
+    "output": "Bonds have stable returns of about 5% annually."
+  },
+  {
+    "instruction": "Which investment has consistent performance?",
+    "output": "Bonds have consistent performance with returns around 5% annually."
+  }
+]
